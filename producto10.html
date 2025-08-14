@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FrontEnd Store</title>
+    <link rel="stylesheet" href="/css/normalize.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html"
+        ><img class="header_logo" src="img/logo.png" alt="Logotipo"
+      /></a>
+    </header>
+
+    <nav class="navegacion">
+      <a class="navegacion_enlace" href="index.html">Tienda</a>
+      <a class="navegacion_enlace navegacion_enlace-activo" href="nosotros.html"
+        >Nosotros</a
+      >
+    </nav>
+    <main class="contenedor">
+      <h1>TypeScript</h1>
+      <div class="camisa">
+        <img class="camisa_imagen" src="img/10.jpg" alt="imagen de Producto" />
+        <div class="camisa-contenido">
+          <p>
+            El polo TypeScript es para aquellos desarrolladores que llevan su
+            código JavaScript al siguiente nivel. En un elegante blanco con el
+            logo azul de TypeScript, este polo es perfecto para quienes
+            prefieren la seguridad tipada en su desarrollo. Hecho con tejidos
+            suaves y duraderos, este polo no solo representa tu amor por
+            TypeScript, sino que también te asegura confort en cada jornada de
+            programación.
+          </p>
+          <form class="formulario">
+            <select class="formulario-campo">
+              <option disabled selected>----Seleccionar Talla----</option>
+              <option>Chico</option>
+              <option>Mediano</option>
+              <option>Grande</option>
+            </select>
+            <input
+              class="formulario-campo"
+              type="number"
+              placeholder="Cantidad"
+              min="1"
+            />
+            <input
+              class="formulario-submit"
+              type="submit"
+              value="Agregar Carrito"
+            />
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-texto">
+        FrontEnd Store - Todos los derechos Reservados 2024.
+      </p>
+    </footer>
+  </body>
+</html>

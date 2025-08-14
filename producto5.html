@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FrontEnd Store</title>
+    <link rel="stylesheet" href="/css/normalize.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html"
+        ><img class="header_logo" src="img/logo.png" alt="Logotipo"
+      /></a>
+    </header>
+
+    <nav class="navegacion">
+      <a class="navegacion_enlace" href="index.html">Tienda</a>
+      <a class="navegacion_enlace navegacion_enlace-activo" href="nosotros.html"
+        >Nosotros</a
+      >
+    </nav>
+    <main class="contenedor">
+      <h1>Node.js</h1>
+      <div class="camisa">
+        <img class="camisa_imagen" src="img/5.jpg" alt="imagen de Producto" />
+        <div class="camisa-contenido">
+          <p>
+            Si Node.js es tu entorno favorito para crear aplicaciones escalables
+            y rápidas, este polo es para ti. Con un diseño minimalista en gris y
+            el emblemático logo de Node.js en el pecho, este polo está hecho
+            para desarrolladores que valoran tanto la eficiencia en su código
+            como en su vestimenta. Fabricado con materiales de primera calidad,
+            este polo te garantiza comodidad y durabilidad, ya sea en la oficina
+            o en tus proyectos personales.
+          </p>
+          <form class="formulario">
+            <select class="formulario-campo">
+              <option disabled selected>----Seleccionar Talla----</option>
+              <option>Chico</option>
+              <option>Mediano</option>
+              <option>Grande</option>
+            </select>
+            <input
+              class="formulario-campo"
+              type="number"
+              placeholder="Cantidad"
+              min="1"
+            />
+            <input
+              class="formulario-submit"
+              type="submit"
+              value="Agregar Carrito"
+            />
+          </form>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

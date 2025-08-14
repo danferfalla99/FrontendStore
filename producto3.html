@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FrontEnd Store</title>
+    <link rel="stylesheet" href="/css/normalize.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html"
+        ><img class="header_logo" src="img/logo.png" alt="Logotipo"
+      /></a>
+    </header>
+
+    <nav class="navegacion">
+      <a class="navegacion_enlace" href="index.html">Tienda</a>
+      <a class="navegacion_enlace navegacion_enlace-activo" href="nosotros.html"
+        >Nosotros</a
+      >
+    </nav>
+    <main class="contenedor">
+      <h1>React JS</h1>
+      <div class="camisa">
+        <img class="camisa_imagen" src="img/3.jpg" alt="imagen de Producto" />
+        <div class="camisa-contenido">
+          <p>
+            Este polo ReactJS es para aquellos que viven y respiran JavaScript.
+            Con un diseño moderno y un logo ReactJS en azul vibrante, este polo
+            en tono oscuro es el epítome del estilo tech. Perfecto para
+            hackathons, meetups o simplemente para mostrar tu amor por ReactJS
+            en el día a día. Confeccionado con materiales premium, este polo no
+            solo se ve bien, sino que también ofrece un confort excepcional. Si
+            ReactJS es tu framework favorito, este es el polo que necesitas.
+          </p>
+          <form class="formulario">
+            <select class="formulario-campo">
+              <option disabled selected>----Seleccionar Talla----</option>
+              <option>Chico</option>
+              <option>Mediano</option>
+              <option>Grande</option>
+            </select>
+            <input
+              class="formulario-campo"
+              type="number"
+              placeholder="Cantidad"
+              min="1"
+            />
+            <input
+              class="formulario-submit"
+              type="submit"
+              value="Agregar Carrito"
+            />
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-texto">
+        FrontEnd Store - Todos los derechos Reservados 2024.
+      </p>
+    </footer>
+  </body>
+</html>

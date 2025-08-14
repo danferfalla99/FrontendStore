@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FrontEnd Store</title>
+    <link rel="stylesheet" href="/css/normalize.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html"
+        ><img class="header_logo" src="img/logo.png" alt="Logotipo"
+      /></a>
+    </header>
+
+    <nav class="navegacion">
+      <a class="navegacion_enlace" href="index.html">Tienda</a>
+      <a class="navegacion_enlace navegacion_enlace-activo" href="nosotros.html"
+        >Nosotros</a
+      >
+    </nav>
+    <main class="contenedor">
+      <h1>Redux</h1>
+      <div class="camisa">
+        <img class="camisa_imagen" src="img/4.jpg" alt="imagen de Producto" />
+        <div class="camisa-contenido">
+          <p>
+            Lleva la gestión del estado al siguiente nivel con este polo Redux.
+            Con un diseño sencillo pero impactante, este polo es perfecto para
+            desarrolladores que confían en Redux para mantener sus aplicaciones
+            en orden. En un tono moderno y con el logo de Redux, este polo es
+            tan funcional y eficiente como la propia librería. Fabricado con
+            materiales de alta calidad, te ofrece la comodidad y durabilidad que
+            necesitas para afrontar cualquier desafío de desarrollo. Ideal para
+            el trabajo diario, conferencias o meetups, este polo Redux es una
+            pieza esencial para cualquier desarrollador que ame el JavaScript
+            moderno.
+          </p>
+          <form class="formulario">
+            <select class="formulario-campo">
+              <option disabled selected>----Seleccionar Talla----</option>
+              <option>Chico</option>
+              <option>Mediano</option>
+              <option>Grande</option>
+            </select>
+            <input
+              class="formulario-campo"
+              type="number"
+              placeholder="Cantidad"
+              min="1"
+            />
+            <input
+              class="formulario-submit"
+              type="submit"
+              value="Agregar Carrito"
+            />
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-texto">
+        FrontEnd Store - Todos los derechos Reservados 2024.
+      </p>
+    </footer>
+  </body>
+</html>
